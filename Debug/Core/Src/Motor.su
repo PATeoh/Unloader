@@ -1,0 +1,7 @@
+../Core/Src/Motor.c:64:6:Homing	8	static
+../Core/Src/Motor.c:270:6:Motor1	16	static
+../Core/Src/Motor.c:311:6:Motor2	16	static
+../Core/Src/Motor.c:349:6:Motor3	16	static
+../Core/Src/Motor.c:387:6:Motor4	16	static
+../Core/Src/Motor.c:425:6:CheckLimit	8	static
+../Core/Src/Motor.c:488:6:SensorRead	8	static

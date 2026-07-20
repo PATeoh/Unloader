@@ -1,0 +1,6 @@
+../Core/Src/Commands.c:152:6:READ_SENSORS_SLAVE_BOARD	1
+../Core/Src/Commands.c:206:6:TEST_FLOW	49
+../Core/Src/Commands.c:546:6:TEST_FLOW_2	49
+../Core/Src/Commands.c:834:6:Check_Flags_To_Trigger_SlaveIO	25
+../Core/Src/Commands.c:878:6:TRIGGER_R	49
+../Core/Src/Commands.c:1118:6:READ_SLAVE_INPUT	17

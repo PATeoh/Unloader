@@ -1,0 +1,11 @@
+../Core/Src/Integer_2_ASCII.c:21:5:Convert_ASCII_2_INT	40	static
+../Core/Src/Integer_2_ASCII.c:62:5:Conv_ASCII_2_INT	40	static
+../Core/Src/Integer_2_ASCII.c:106:6:Convert_Int_2_Bytes	24	static
+../Core/Src/Integer_2_ASCII.c:135:6:Convert_Integer_2_ASCII	24	static
+../Core/Src/Integer_2_ASCII.c:178:14:ADC_MATH_VOLT	24	static
+../Core/Src/Integer_2_ASCII.c:194:14:DAC_MATH_VOLT	24	static
+../Core/Src/Integer_2_ASCII.c:211:6:INT_2_ASCII_NO_DOT	24	static
+../Core/Src/Integer_2_ASCII.c:249:6:LONG_2_ASCII_NO_DOT	24	static
+../Core/Src/Integer_2_ASCII.c:304:6:HexToASCII_Int	24	static
+../Core/Src/Integer_2_ASCII.c:323:6:HexToASCII_Long	24	static
+../Core/Src/Integer_2_ASCII.c:358:6:HexToASCII_Long_Old	24	static

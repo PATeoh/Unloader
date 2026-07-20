@@ -1,0 +1,11 @@
+../Core/Src/Memory.c:21:6:MOVE_Long_MemToMem	2
+../Core/Src/Memory.c:44:6:MOVE_Word_MemToMem	2
+../Core/Src/Memory.c:69:6:MOVE_Byte_MemToMem	2
+../Core/Src/Memory.c:94:9:Mem_Compare_Byte	3
+../Core/Src/Memory.c:135:9:Mem_Compare_Word	3
+../Core/Src/Memory.c:166:6:Conv16bits_To_8bits	2
+../Core/Src/Memory.c:190:6:OneWord_To_TwoBytes	3
+../Core/Src/Memory.c:227:6:Convert_Mem_TwoBytes_To_OneWord	2
+../Core/Src/Memory.c:257:6:Long_To_FourBytes	2
+../Core/Src/Memory.c:301:6:Convert_Mem_FourBytes_To_Long	2
+../Core/Src/Memory.c:343:6:ClearMem	2
